@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOON Engenharia Civil LTDA</title>
+  <meta name="description" content="SOON Engenharia Civil LTDA — Site fictício desenvolvido para processo seletivo da Pórtis Soluções em Engenharia." />
+  <style>
+    :root {
+      --preto: #000000;
+      --branco: #ffffff;
+      --azul-claro: #a9cbdc;
+      --azul-escuro: #0b1f2a;
+      --cinza: #2b2b2b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background-color: var(--branco);
+      color: var(--cinza);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--preto), var(--azul-escuro));
+      color: var(--branco);
+      padding: 64px 24px 56px;
+      text-align: center;
+    }
+    .logo {
+      max-width: 220px;
+      margin: 0 auto 24px;
+    }
+    header h1 {
+      font-size: clamp(2.4rem, 5vw, 3.4rem);
+      letter-spacing: 0.18em;
+      margin-bottom: 12px;
+    }
+    header p {
+      max-width: 720px;
+      margin: 0 auto;
+      color: #e0e0e0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+      margin-top: 32px;
+    }
+    nav a {
+      color: var(--branco);
+      text-decoration: none;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+    nav a:hover { color: var(--azul-claro); }
+
+    section {
+      padding: 72px 24px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 1.9rem;
+      margin-bottom: 18px;
+      color: var(--preto);
+    }
+    section p { color: #444; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+      margin-top: 36px;
+    }
+    .card {
+      background: var(--branco);
+      padding: 30px;
+      border-radius: 14px;
+      border: 1px solid #e5e5e5;
+      box-shadow: 0 12px 30px rgba(0,0,0,.08);
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: var(--azul-escuro);
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .value {
+      border-left: 4px solid var(--azul-claro);
+      padding-left: 18px;
+    }
+
+    .processo {
+      background: #f5f7f9;
+      border-left: 6px solid var(--azul-escuro);
+      padding: 28px;
+      border-radius: 12px;
+    }
+
+    footer {
+      background: var(--preto);
+      padding: 40px 24px;
+      text-align: center;
+      color: #cfcfcf;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Logo fictício da SOON Engenharia -->
+    <img src="logo-soon.png" alt="Logo SOON Engenharia" class="logo" />
+
+    <h1>SOON ENGENHARIA</h1>
+    <p>
+      Engenharia civil focada em projetos estruturais, planejamento e soluções técnicas
+      para o ambiente construído.
+    </p>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#atuacao">Atuação</a>
+      <a href="#processo">Processo Seletivo</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre a SOON</h2>
+    <p>
+      A <strong>SOON Engenharia Civil LTDA</strong> é uma empresa <strong>fictícia</strong>, desenvolvida
+      para fins acadêmicos e conceituais, com foco na área de engenharia civil. Atua no
+      desenvolvimento de projetos, planejamento técnico e soluções construtivas,
+      sempre priorizando racionalidade, eficiência e inovação.
+    </p>
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Projetos Estruturais</h3>
+        <p>Dimensionamento e detalhamento estrutural com foco em segurança e desempenho.</p>
+      </div>
+      <div class="card">
+        <h3>Projetos Arquitetônicos</h3>
+        <p>Soluções integradas considerando viabilidade técnica e construtiva.</p>
+      </div>
+      <div class="card">
+        <h3>Planejamento de Obras</h3>
+        <p>Cronogramas, organização técnica e apoio à execução.</p>
+      </div>
+      <div class="card">
+        <h3>Consultoria em Engenharia Civil</h3>
+        <p>Análises técnicas e suporte à tomada de decisões.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="atuacao">
+    <h2>Áreas de Atuação</h2>
+    <div class="values">
+      <div class="value"><strong>Edificações</strong><p>Residenciais e comerciais.</p></div>
+      <div class="value"><strong>Infraestrutura</strong><p>Soluções para sistemas urbanos.</p></div>
+      <div class="value"><strong>Compatibilização</strong><p>Integração entre disciplinas.</p></div>
+      <div class="value"><strong>Sustentabilidade</strong><p>Uso racional de recursos.</p></div>
+    </div>
+  </section>
+
+  <section id="processo">
+    <h2>Processo Seletivo — Pórtis Soluções em Engenharia</h2>
+    <div class="processo">
+      <p>
+        Este site institucional foi desenvolvido como parte do <strong>processo seletivo da Empresa Júnior
+        Pórtis Soluções em Engenharia</strong>. A proposta tem como objetivo demonstrar habilidades em:
+      </p>
+      <ul>
+        <li>Criação de identidade institucional fictícia</li>
+        <li>Comunicação técnica na área de engenharia</li>
+        <li>Organização de informações e visão de negócio</li>
+        <li>Alinhamento entre engenharia, design e propósito</li>
+      </ul>
+      <p>
+        A SOON Engenharia representa uma empresa conceitual, criada exclusivamente para fins avaliativos.
+      </p>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>
+      📧 contato@soonengenharia.com.br <br />
+      📍 Brasil <br />
+      📐 SOON Engenharia Civil LTDA
+    </p>
+  </section>
+
+  <footer>
+    © 2026 — SOON Engenharia Civil LTDA • Site fictício desenvolvido para o processo seletivo da Pórtis Soluções em Engenharia
+  </footer>
+
+</body>
+</html>
